@@ -1,0 +1,10 @@
+[package]
+name = "cuky-rs"
+version = "0.1.0"
+edition = "2024"
+description = "The official rust client for the cuky vector database."
+authors = ["TheCukitoDev"]
+license = "MIT"
+
+
+[dependencies]
